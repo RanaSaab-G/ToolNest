@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ranasaab-g.github.io/ToolNest/sitemap.xml
